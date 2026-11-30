@@ -1,0 +1,9 @@
+product_id,product_name,brand,model,variant,category,search_query
+P001,Samsung Galaxy S24 FE,Samsung,Galaxy S24 FE,128GB,Smartphone,Samsung Galaxy S24 FE 128GB
+P002,Apple iPhone 15,Apple,iPhone 15,128GB,Smartphone,Apple iPhone 15 128GB
+P003,Sony WH-1000XM5,Sony,WH-1000XM5,Black,Headphones,Sony WH-1000XM5 Black
+P004,JBL Tune 770NC,JBL,Tune 770NC,Black,Headphones,JBL Tune 770NC Black
+P005,Logitech G102 Lightsync,Logitech,G102 Lightsync,Black,Mouse,Logitech G102 Lightsync Black
+P006,Samsung T7 Shield,Samsung,T7 Shield,1TB Black,Storage,Samsung T7 Shield 1TB Black
+P007,Apple iPad 11th Generation,Apple,iPad 11th Generation,128GB WiFi,Tablet,Apple iPad 11th Generation 128GB WiFi
+P008,Logitech K380,Logitech,K380,Graphite,Keyboard,Logitech K380 Graphite
