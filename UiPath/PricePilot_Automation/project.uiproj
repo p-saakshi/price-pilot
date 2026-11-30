@@ -1,0 +1,6 @@
+{
+  "Name": "PricePilot_Automation",
+  "ProjectType": "Process",
+  "Description": "Automated product price comparison across Amazon, Flipkart and Croma",
+  "MainFile": "Main.xaml"
+}
